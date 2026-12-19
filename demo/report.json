@@ -1,0 +1,282 @@
+{
+  "min_kw_cop": 1200,
+  "ranking": [
+    "A",
+    "C"
+  ],
+  "quotes": [
+    {
+      "id": "A",
+      "sha256": "99832de6512b1957ba3fa2d3a894f442497203ce2af2e3e1dab31216db26daca",
+      "fields": {
+        "supplier": {
+          "value": "Delta Sur Equipos",
+          "file": "A.txt",
+          "line": 2,
+          "fragment": "Proveedor: Delta Sur Equipos",
+          "supplier": "Delta Sur Equipos"
+        },
+        "power": {
+          "value": 1200,
+          "file": "A.txt",
+          "line": 4,
+          "fragment": "Potencia: 1.200 kW COP",
+          "supplier": "Delta Sur Equipos"
+        },
+        "unit": {
+          "value": "kW",
+          "file": "A.txt",
+          "line": 4,
+          "fragment": "Potencia: 1.200 kW COP",
+          "supplier": "Delta Sur Equipos"
+        },
+        "rating": {
+          "value": "COP",
+          "file": "A.txt",
+          "line": 4,
+          "fragment": "Potencia: 1.200 kW COP",
+          "supplier": "Delta Sur Equipos"
+        },
+        "currency": {
+          "value": "USD",
+          "file": "A.txt",
+          "line": 5,
+          "fragment": "Precio: USD 185.000",
+          "supplier": "Delta Sur Equipos"
+        },
+        "amount": {
+          "value": 185000,
+          "file": "A.txt",
+          "line": 5,
+          "fragment": "Precio: USD 185.000",
+          "supplier": "Delta Sur Equipos"
+        },
+        "days": {
+          "value": 21,
+          "file": "A.txt",
+          "line": 6,
+          "fragment": "Entrega: 21 días",
+          "supplier": "Delta Sur Equipos"
+        },
+        "months": {
+          "value": 12,
+          "file": "A.txt",
+          "line": 7,
+          "fragment": "Garantía: 12 meses",
+          "supplier": "Delta Sur Equipos"
+        }
+      },
+      "price": {
+        "currency": "USD",
+        "amount": 185000,
+        "rate": "1.00",
+        "usd": "185000.00"
+      },
+      "kw_cop": 1200,
+      "missing": [],
+      "status": "comparable",
+      "reason": "1200 kW COP declarados frente al mínimo de 1200 kW COP."
+    },
+    {
+      "id": "A2",
+      "sha256": "99832de6512b1957ba3fa2d3a894f442497203ce2af2e3e1dab31216db26daca",
+      "fields": {
+        "supplier": {
+          "value": "Delta Sur Equipos",
+          "file": "A2.txt",
+          "line": 2,
+          "fragment": "Proveedor: Delta Sur Equipos",
+          "supplier": "Delta Sur Equipos"
+        },
+        "power": {
+          "value": 1200,
+          "file": "A2.txt",
+          "line": 4,
+          "fragment": "Potencia: 1.200 kW COP",
+          "supplier": "Delta Sur Equipos"
+        },
+        "unit": {
+          "value": "kW",
+          "file": "A2.txt",
+          "line": 4,
+          "fragment": "Potencia: 1.200 kW COP",
+          "supplier": "Delta Sur Equipos"
+        },
+        "rating": {
+          "value": "COP",
+          "file": "A2.txt",
+          "line": 4,
+          "fragment": "Potencia: 1.200 kW COP",
+          "supplier": "Delta Sur Equipos"
+        },
+        "currency": {
+          "value": "USD",
+          "file": "A2.txt",
+          "line": 5,
+          "fragment": "Precio: USD 185.000",
+          "supplier": "Delta Sur Equipos"
+        },
+        "amount": {
+          "value": 185000,
+          "file": "A2.txt",
+          "line": 5,
+          "fragment": "Precio: USD 185.000",
+          "supplier": "Delta Sur Equipos"
+        },
+        "days": {
+          "value": 21,
+          "file": "A2.txt",
+          "line": 6,
+          "fragment": "Entrega: 21 días",
+          "supplier": "Delta Sur Equipos"
+        },
+        "months": {
+          "value": 12,
+          "file": "A2.txt",
+          "line": 7,
+          "fragment": "Garantía: 12 meses",
+          "supplier": "Delta Sur Equipos"
+        }
+      },
+      "status": "duplicada",
+      "duplicate_of": "A"
+    },
+    {
+      "id": "B",
+      "sha256": "deb5875251615a839dc3dfe4feed1fde433491bdfba625a6700c8527842f2d01",
+      "fields": {
+        "supplier": {
+          "value": "Bahía Industrial",
+          "file": "B.txt",
+          "line": 1,
+          "fragment": "Proveedor: Bahía Industrial",
+          "supplier": "Bahía Industrial"
+        },
+        "power": {
+          "value": 1500,
+          "file": "B.txt",
+          "line": 5,
+          "fragment": "Potencia: 1.500 kVA PRP",
+          "supplier": "Bahía Industrial"
+        },
+        "unit": {
+          "value": "kVA",
+          "file": "B.txt",
+          "line": 5,
+          "fragment": "Potencia: 1.500 kVA PRP",
+          "supplier": "Bahía Industrial"
+        },
+        "rating": {
+          "value": "PRP",
+          "file": "B.txt",
+          "line": 5,
+          "fragment": "Potencia: 1.500 kVA PRP",
+          "supplier": "Bahía Industrial"
+        },
+        "days": {
+          "value": 14,
+          "file": "B.txt",
+          "line": 6,
+          "fragment": "Entrega: 14 días",
+          "supplier": "Bahía Industrial"
+        },
+        "currency": {
+          "value": "USD",
+          "file": "B.txt",
+          "line": 7,
+          "fragment": "Precio: USD 160.000",
+          "supplier": "Bahía Industrial"
+        },
+        "amount": {
+          "value": 160000,
+          "file": "B.txt",
+          "line": 7,
+          "fragment": "Precio: USD 160.000",
+          "supplier": "Bahía Industrial"
+        }
+      },
+      "price": {
+        "currency": "USD",
+        "amount": 160000,
+        "rate": "1.00",
+        "usd": "160000.00"
+      },
+      "kw_cop": null,
+      "missing": [
+        "kW COP",
+        "garantía"
+      ],
+      "status": "pendiente",
+      "reason": "No declara kW COP. No se convierten unidades ni regímenes ISO 8528.",
+      "draft": "Asunto: Consulta sobre oferta B — grupo electrógeno\n\nEstimado equipo de Bahía Industrial:\nPara completar la evaluación, agradeceremos confirmar:\n- ¿Cuál es la potencia continua en kW COP según ISO 8528? Adjuntar ficha técnica.\n- ¿Qué plazo de garantía en meses y qué cobertura ofrecen?\n\nGracias,\nCompras · Orinoco Energy Solutions"
+    },
+    {
+      "id": "C",
+      "sha256": "d940f788af593b5fe4694da2930b8fcd92b006f8bd22177ec0c3953aae2210d6",
+      "fields": {
+        "supplier": {
+          "value": "Cauce Electromecánica",
+          "file": "C.txt",
+          "line": 2,
+          "fragment": "Proveedor: Cauce Electromecánica",
+          "supplier": "Cauce Electromecánica"
+        },
+        "currency": {
+          "value": "EUR",
+          "file": "C.txt",
+          "line": 6,
+          "fragment": "Precio: EUR 170.000",
+          "supplier": "Cauce Electromecánica"
+        },
+        "amount": {
+          "value": 170000,
+          "file": "C.txt",
+          "line": 6,
+          "fragment": "Precio: EUR 170.000",
+          "supplier": "Cauce Electromecánica"
+        },
+        "power": {
+          "value": 1250,
+          "file": "C.txt",
+          "line": 7,
+          "fragment": "Potencia: 1.250 kW COP",
+          "supplier": "Cauce Electromecánica"
+        },
+        "unit": {
+          "value": "kW",
+          "file": "C.txt",
+          "line": 7,
+          "fragment": "Potencia: 1.250 kW COP",
+          "supplier": "Cauce Electromecánica"
+        },
+        "rating": {
+          "value": "COP",
+          "file": "C.txt",
+          "line": 7,
+          "fragment": "Potencia: 1.250 kW COP",
+          "supplier": "Cauce Electromecánica"
+        },
+        "days": {
+          "value": 35,
+          "file": "C.txt",
+          "line": 8,
+          "fragment": "Entrega: 35 días",
+          "supplier": "Cauce Electromecánica"
+        }
+      },
+      "price": {
+        "currency": "EUR",
+        "amount": 170000,
+        "rate": "1.10",
+        "usd": "187000.00"
+      },
+      "kw_cop": 1250,
+      "missing": [
+        "garantía"
+      ],
+      "status": "comparable",
+      "reason": "1250 kW COP declarados frente al mínimo de 1200 kW COP.",
+      "draft": "Asunto: Consulta sobre oferta C — grupo electrógeno\n\nEstimado equipo de Cauce Electromecánica:\nPara completar la evaluación, agradeceremos confirmar:\n- ¿Qué plazo de garantía en meses y qué cobertura ofrecen?\n\nGracias,\nCompras · Orinoco Energy Solutions"
+    }
+  ]
+}

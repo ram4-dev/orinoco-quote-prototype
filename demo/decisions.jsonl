@@ -1,0 +1,21 @@
+{"id": "A", "rule": "extract", "reason": "Campos validados; evidencia en fields", "result": ["supplier", "power", "unit", "rating", "currency", "amount", "days", "months"]}
+{"id": "A", "rule": "deduplicate", "reason": "Primera aparición del contenido", "result": "activa"}
+{"id": "A", "rule": "normalize", "reason": "USD por unidad original; tasa fija ficticia", "result": {"currency": "USD", "amount": 185000, "rate": "1.00", "usd": "185000.00"}}
+{"id": "A", "rule": "missing", "reason": "Verificación de potencia continua y garantía explícitas", "result": []}
+{"id": "A", "rule": "eligibility", "reason": "1200 kW COP declarados frente al mínimo de 1200 kW COP.", "result": "comparable"}
+{"id": "A", "rule": "draft", "reason": "Consulta solo por faltantes; sin envío", "result": "no aplica"}
+{"id": "A2", "rule": "extract", "reason": "Campos validados; evidencia en fields", "result": ["supplier", "power", "unit", "rating", "currency", "amount", "days", "months"]}
+{"id": "A2", "rule": "deduplicate", "reason": "Contenido idéntico byte por byte", "result": "A"}
+{"id": "B", "rule": "extract", "reason": "Campos validados; evidencia en fields", "result": ["supplier", "power", "unit", "rating", "days", "currency", "amount"]}
+{"id": "B", "rule": "deduplicate", "reason": "Primera aparición del contenido", "result": "activa"}
+{"id": "B", "rule": "normalize", "reason": "USD por unidad original; tasa fija ficticia", "result": {"currency": "USD", "amount": 160000, "rate": "1.00", "usd": "160000.00"}}
+{"id": "B", "rule": "missing", "reason": "Verificación de potencia continua y garantía explícitas", "result": ["kW COP", "garantía"]}
+{"id": "B", "rule": "eligibility", "reason": "No declara kW COP. No se convierten unidades ni regímenes ISO 8528.", "result": "pendiente"}
+{"id": "B", "rule": "draft", "reason": "Consulta solo por faltantes; sin envío", "result": "requiere confirmación"}
+{"id": "C", "rule": "extract", "reason": "Campos validados; evidencia en fields", "result": ["supplier", "currency", "amount", "power", "unit", "rating", "days"]}
+{"id": "C", "rule": "deduplicate", "reason": "Primera aparición del contenido", "result": "activa"}
+{"id": "C", "rule": "normalize", "reason": "USD por unidad original; tasa fija ficticia", "result": {"currency": "EUR", "amount": 170000, "rate": "1.10", "usd": "187000.00"}}
+{"id": "C", "rule": "missing", "reason": "Verificación de potencia continua y garantía explícitas", "result": ["garantía"]}
+{"id": "C", "rule": "eligibility", "reason": "1250 kW COP declarados frente al mínimo de 1200 kW COP.", "result": "comparable"}
+{"id": "C", "rule": "draft", "reason": "Consulta solo por faltantes; sin envío", "result": "requiere confirmación"}
+{"id": null, "rule": "ranking", "reason": "Solo comparables por USD ascendente; no adjudica", "result": ["A", "C"]}

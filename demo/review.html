@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orinoco · Revisión de ofertas</title>
+<style>
+body{background:#f3f5f2;color:#193433;font:15px/1.5 Inter,system-ui,sans-serif;margin:4% auto;padding:0 5%;max-width:1050px}
+header,dt{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#45615c}
+header{font-weight:750;border-bottom:1px solid #bacac4;padding-bottom:14px}
+h1{font-size:clamp(25px,4vw,38px);letter-spacing:-.04em;margin:24px 0 10px}
+strong{float:left;margin-right:14px;background:#164f44;color:white;padding:2px 12px;border-radius:5px}
+article{background:white;border-left:4px solid #218064;padding:18px 24px;margin:22px 0;box-shadow:0 2px 7px #1232}
+.pendiente{border-color:#c17a20}
+h2{font-size:19px;margin:0}
+dl{display:grid;grid-template-columns:repeat(7,auto);gap:14px}
+dd{margin:4px 0;font-weight:600}
+p{color:#455d5a}
+details{border-top:1px solid #dfe7e4;padding:9px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600;color:#14654f}
+pre{white-space:pre-wrap;background:#f5f6f4;padding:16px;font:inherit}
+@media(max-width:960px){dl{grid-template-columns:repeat(2,1fr)}article{padding:16px}}
+</style>
+<header>Orinoco Energy Solutions &nbsp; / &nbsp; Compras · Simulación</header>
+<main><h1>Grupo electrógeno · mínimo 1200 kW COP</h1><strong>A → C</strong><p>Orden por precio en USD entre ofertas que cumplen la potencia. No implica adjudicación.</p>
+<article class="comparable"><h2>A · Delta Sur Equipos</h2><dl>
+<div><dt>Potencia</dt><dd>1200 kW COP</dd></div>
+<div><dt>Original</dt><dd>USD 185.000,00</dd></div>
+<div><dt>Tasa</dt><dd>1,00</dd></div>
+<div><dt>USD</dt><dd>185.000,00</dd></div>
+<div><dt>Entrega</dt><dd>21 días</dd></div>
+<div><dt>Garantía</dt><dd>12 meses</dd></div>
+<div><dt>Estado</dt><dd>Comparable</dd></div>
+</dl><p>A: 1200 kW COP declarados frente al mínimo de 1200 kW COP.</p><details><summary>Ver evidencia</summary>
+<p>supplier · A.txt:2 — Proveedor: Delta Sur Equipos</p>
+<p>power · A.txt:4 — Potencia: 1.200 kW COP</p>
+<p>unit · A.txt:4 — Potencia: 1.200 kW COP</p>
+<p>rating · A.txt:4 — Potencia: 1.200 kW COP</p>
+<p>currency · A.txt:5 — Precio: USD 185.000</p>
+<p>amount · A.txt:5 — Precio: USD 185.000</p>
+<p>days · A.txt:6 — Entrega: 21 días</p>
+<p>months · A.txt:7 — Garantía: 12 meses</p>
+</details>
+</article>
+<p>A2: copia exacta de A. Excluida de la comparación.</p>
+<article class="pendiente"><h2>B · Bahía Industrial</h2><dl>
+<div><dt>Potencia</dt><dd>1500 kVA PRP</dd></div>
+<div><dt>Original</dt><dd>USD 160.000,00</dd></div>
+<div><dt>Tasa</dt><dd>1,00</dd></div>
+<div><dt>USD</dt><dd>160.000,00</dd></div>
+<div><dt>Entrega</dt><dd>14 días</dd></div>
+<div><dt>Garantía</dt><dd>Sin dato</dd></div>
+<div><dt>Estado</dt><dd>Pendiente</dd></div>
+</dl><p>B: No declara kW COP. No se convierten unidades ni regímenes ISO 8528. Falta confirmar: kW COP, garantía.</p><details><summary>Ver evidencia</summary>
+<p>supplier · B.txt:1 — Proveedor: Bahía Industrial</p>
+<p>power · B.txt:5 — Potencia: 1.500 kVA PRP</p>
+<p>unit · B.txt:5 — Potencia: 1.500 kVA PRP</p>
+<p>rating · B.txt:5 — Potencia: 1.500 kVA PRP</p>
+<p>days · B.txt:6 — Entrega: 14 días</p>
+<p>currency · B.txt:7 — Precio: USD 160.000</p>
+<p>amount · B.txt:7 — Precio: USD 160.000</p>
+</details>
+<details><summary>Revisar consulta · sin enviar</summary><pre>Asunto: Consulta sobre oferta B — grupo electrógeno
+
+Estimado equipo de Bahía Industrial:
+Para completar la evaluación, agradeceremos confirmar:
+- ¿Cuál es la potencia continua en kW COP según ISO 8528? Adjuntar ficha técnica.
+- ¿Qué plazo de garantía en meses y qué cobertura ofrecen?
+
+Gracias,
+Compras · Orinoco Energy Solutions</pre>Para confirmar localmente: <code>python3 main.py --review B</code></details>
+</article>
+<article class="comparable"><h2>C · Cauce Electromecánica</h2><dl>
+<div><dt>Potencia</dt><dd>1250 kW COP</dd></div>
+<div><dt>Original</dt><dd>EUR 170.000,00</dd></div>
+<div><dt>Tasa</dt><dd>1,10</dd></div>
+<div><dt>USD</dt><dd>187.000,00</dd></div>
+<div><dt>Entrega</dt><dd>35 días</dd></div>
+<div><dt>Garantía</dt><dd>Sin dato</dd></div>
+<div><dt>Estado</dt><dd>Comparable</dd></div>
+</dl><p>C: 1250 kW COP declarados frente al mínimo de 1200 kW COP. Falta confirmar: garantía.</p><details><summary>Ver evidencia</summary>
+<p>supplier · C.txt:2 — Proveedor: Cauce Electromecánica</p>
+<p>currency · C.txt:6 — Precio: EUR 170.000</p>
+<p>amount · C.txt:6 — Precio: EUR 170.000</p>
+<p>power · C.txt:7 — Potencia: 1.250 kW COP</p>
+<p>unit · C.txt:7 — Potencia: 1.250 kW COP</p>
+<p>rating · C.txt:7 — Potencia: 1.250 kW COP</p>
+<p>days · C.txt:8 — Entrega: 35 días</p>
+</details>
+<details><summary>Revisar consulta · sin enviar</summary><pre>Asunto: Consulta sobre oferta C — grupo electrógeno
+
+Estimado equipo de Cauce Electromecánica:
+Para completar la evaluación, agradeceremos confirmar:
+- ¿Qué plazo de garantía en meses y qué cobertura ofrecen?
+
+Gracias,
+Compras · Orinoco Energy Solutions</pre>Para confirmar localmente: <code>python3 main.py --review C</code></details>
+</article>
+<p>Tasa ficticia por unidad: 1 EUR = 1,10 USD. USD se conserva a 1,00.</p>
+<p>Consultas sin enviar. La exportación requiere confirmación humana.</p></main>
+</html>
